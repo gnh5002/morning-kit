@@ -31,7 +31,9 @@ p{margin:.8rem 0 1.35rem;max-width:53ch}
 .primary span{border-left:1px solid #adbcca;padding-left:1rem}
 .small,figcaption,footer p{font-size:.92rem}
 .small{margin:.8rem 0 1.1rem;max-width:43ch}
-.read{display:inline-block;padding-block:.4rem}
+.quick{max-width:23rem;border-bottom:1px solid var(--line)}
+.quick .file{color:var(--link);border-color:var(--line);padding:.55rem 0;min-height:2.875rem;font-weight:400}
+.quick .file span{color:var(--ink);text-decoration:none}
 figure{margin:0}
 .desk{position:relative;isolation:isolate;display:grid;align-items:start;justify-items:start;padding:8% 0 0 9%;aspect-ratio:1.02;overflow:hidden;background-color:#e2ebf2;background-image:radial-gradient(#849cb1 .85px,transparent 1px);background-size:18px 18px}
 .paper{display:block;width:77%;height:auto;box-shadow:0 9px 25px #132d4c36;transform:rotate(-5deg)}
