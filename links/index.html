@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2c3e50">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Find the free Rich &amp; Fit morning kit, a beginner strength guide, and tips for choosing a light loop band.">
+  <title>Rich &amp; Fit | Links</title>
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <style>
+    .bio {
+      width: min(42rem, 100% - 2.5rem);
+      margin-inline: auto;
+    }
+    .site-header { padding-block: .85rem; }
+    .profile {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      min-height: 2.75rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .profile:hover { text-decoration: underline; }
+    .bio-heading { padding-block: clamp(2.5rem, 8vw, 5rem) 1.6rem; }
+    .bio-heading h1 { font-size: clamp(3rem, 10vw, 5.5rem); }
+    .bio-heading p { margin: .7rem 0 0; }
+    .destinations {
+      display: grid;
+      gap: .6rem;
+      align-items: stretch;
+    }
+    .destination {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: .35rem 1rem;
+      padding: 1rem clamp(1rem, 4vw, 1.5rem);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .destination:hover .destination-title { text-decoration: underline; }
+    .destination-title { font: 700 clamp(1.12rem, 4vw, 1.5rem)/1.2 Montserrat, Arial, sans-serif; }
+    .destination-note { grid-column: 1; font-size: .94rem; }
+    .destination-arrow {
+      grid-area: 1 / 2 / 3 / 3;
+      font-size: 1.3rem;
+      justify-self: end;
+    }
+    .destination-kit {
+      min-height: 7.25rem;
+      border-color: var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .destination-kit .destination-arrow { color: #e6c565; }
+    .guide {
+      border-top: 1px solid var(--line);
+      margin-top: clamp(2.5rem, 8vw, 4.5rem);
+      padding-top: 1.5rem;
+      scroll-margin-top: 1rem;
+    }
+    .guide h2 { font-size: clamp(1.6rem, 5.5vw, 2.4rem); }
+    .guide h3 { font-size: 1.05rem; }
+    .guide p { max-width: 55ch; }
+    .guide p:last-child { margin-bottom: 0; }
+    .bio-footer { margin-top: 3rem; }
+    .bio-footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to links</a>
+  <header class="site-header">
+    <div class="bio">
+      <a class="profile" href="https://www.instagram.com/richandfitco/">
+        <img src="../assets/mark.svg" width="28" height="28" alt="">
+        @richandfitco
+      </a>
+    </div>
+  </header>
+  <main id="main" class="bio">
+    <div class="bio-heading">
+      <h1>Rich &amp; Fit</h1>
+      <p>Routines for money, movement and focus.</p>
+    </div>
+    <nav class="destinations" aria-label="Rich &amp; Fit links">
+      <a class="destination destination-kit" href="../">
+        <strong class="destination-title">Free Morning Kit</strong>
+        <span class="destination-note">Get the five-minute guide and trackers.</span>
+        <span class="destination-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a class="destination" href="#beginner-strength">
+        <strong class="destination-title">Beginner Strength</strong>
+        <span class="destination-note">Try a chair sit-to-stand with an optional band.</span>
+        <span class="destination-arrow" aria-hidden="true">&darr;</span>
+      </a>
+      <a class="destination" href="#fitness-gear">
+        <strong class="destination-title">Fitness Gear</strong>
+        <span class="destination-note">See what to look for in a light loop band.</span>
+        <span class="destination-arrow" aria-hidden="true">&darr;</span>
+      </a>
+    </nav>
+    <section class="guide" id="beginner-strength" aria-labelledby="strength-title">
+      <h2 id="strength-title">Beginner Strength</h2>
+      <h3>Start with bodyweight</h3>
+      <p>Sit near the front of a sturdy chair without wheels. Keep your feet flat and about hip-width apart. Lean slightly forward, stand up, then lower yourself slowly.</p>
+      <h3>Try a light band</h3>
+      <p>Once the bodyweight version feels steady, place a light loop band just above your knees. Keep your knees in line with your toes as you stand and sit.</p>
+    </section>
+    <section class="guide" id="fitness-gear" aria-labelledby="gear-title">
+      <h2 id="gear-title">Fitness Gear</h2>
+      <p>Look for a short, closed-loop band labeled light or extra light. Check the product’s resistance label before choosing a color, since colors vary by brand.</p>
+      <p><a href="https://www.performbetter.com/First-Place-Mini-Band/">See the Perform Better Mini Band specs</a></p>
+    </section>
+  </main>
+  <footer class="bio-footer">
+    <div class="bio"><p>Alex Sterling is the AI presenter for Rich &amp; Fit.</p></div>
+  </footer>
+</body>
+</html>
